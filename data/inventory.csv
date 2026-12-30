@@ -1,0 +1,51 @@
+sku,item_name,supplier,unit_cost,on_hand,lead_time_days
+SKU-001,Bearing 1,Fenner,4172,513,12
+SKU-002,Spur Gear 2,SKF India,1039,168,27
+SKU-003,Spur Gear 3,Timken,4034,550,16
+SKU-004,Hex Bolt 4,NBC Bearings,86,176,21
+SKU-005,Hex Bolt 5,NBC Bearings,3994,260,15
+SKU-006,Oil Seal 6,SKF India,3945,397,10
+SKU-007,Bearing 7,NBC Bearings,3912,75,23
+SKU-008,Spur Gear 8,SKF India,3341,334,29
+SKU-009,V-Belt 9,Fenner,2384,303,10
+SKU-010,Bearing 10,Fenner,3540,470,24
+SKU-011,Hex Bolt 11,Unbrako,1421,597,10
+SKU-012,Oil Seal 12,Fenner,3914,398,22
+SKU-013,Spur Gear 13,Timken,2800,245,24
+SKU-014,Spur Gear 14,Unbrako,2321,243,15
+SKU-015,Spur Gear 15,NBC Bearings,2552,250,22
+SKU-016,Spur Gear 16,Timken,2865,488,10
+SKU-017,Hex Bolt 17,Unbrako,234,192,5
+SKU-018,Bearing 18,Timken,741,100,5
+SKU-019,Oil Seal 19,SKF India,1265,200,15
+SKU-020,Hex Bolt 20,NBC Bearings,616,13,27
+SKU-021,Hex Bolt 21,Fenner,2226,63,6
+SKU-022,V-Belt 22,SKF India,3358,54,15
+SKU-023,Bearing 23,NBC Bearings,3289,462,22
+SKU-024,Oil Seal 24,SKF India,2381,433,8
+SKU-025,Spur Gear 25,Fenner,4282,418,22
+SKU-026,Spur Gear 26,NBC Bearings,2847,277,11
+SKU-027,Hex Bolt 27,Timken,442,430,24
+SKU-028,Oil Seal 28,Timken,3836,96,18
+SKU-029,Hex Bolt 29,NBC Bearings,2894,540,17
+SKU-030,Hex Bolt 30,Fenner,3191,300,7
+SKU-031,Hex Bolt 31,Unbrako,2848,562,15
+SKU-032,V-Belt 32,NBC Bearings,2790,91,26
+SKU-033,Bearing 33,SKF India,498,298,3
+SKU-034,Hex Bolt 34,Unbrako,2818,417,23
+SKU-035,Oil Seal 35,Fenner,3984,297,16
+SKU-036,Bearing 36,Fenner,1554,267,22
+SKU-037,Oil Seal 37,SKF India,3034,99,20
+SKU-038,Oil Seal 38,Timken,202,228,14
+SKU-039,V-Belt 39,Fenner,1770,143,11
+SKU-040,Spur Gear 40,Unbrako,2211,180,19
+SKU-041,Bearing 41,NBC Bearings,4914,410,6
+SKU-042,Spur Gear 42,Unbrako,1112,378,18
+SKU-043,Spur Gear 43,Unbrako,1418,364,5
+SKU-044,V-Belt 44,Timken,2072,217,20
+SKU-045,Bearing 45,Unbrako,4963,575,19
+SKU-046,Oil Seal 46,Timken,4274,52,5
+SKU-047,Hex Bolt 47,Timken,221,205,23
+SKU-048,Oil Seal 48,Fenner,1208,70,14
+SKU-049,Spur Gear 49,Fenner,4117,203,24
+SKU-050,Spur Gear 50,SKF India,338,577,4
