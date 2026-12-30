@@ -5,7 +5,7 @@ what to order and how urgently, and what company policy says. **Every number com
 tested Python tools, and every rule comes from the policy document (RAG).** The LLM
 never does maths.
 
-![SupplyMind demo](docs/demo.png)
+
 
 ## What it does
 - **Stock-out risk:** finds SKUs that will run out before a new delivery could arrive
